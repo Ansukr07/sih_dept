@@ -56,17 +56,18 @@ function Header() {
             Home
           </Link>
           <Link
-            href="/booking"
-            className="text-foreground hover:text-primary transition-colors"
-          >
-            Book an Appointment
-          </Link>
-          <Link
             href="/mannsaathi"
             className="text-foreground hover:text-primary transition-colors"
           >
             MannSaathi (AI Companion)
           </Link>
+          <Link
+            href="/booking"
+            className="text-foreground hover:text-primary transition-colors"
+          >
+            Book an Appointment
+          </Link>
+
           <Link
             href="/resources"
             className="text-foreground hover:text-primary transition-colors"
