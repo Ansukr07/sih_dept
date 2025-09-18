@@ -176,7 +176,7 @@ export default function BookingPage() {
                         type="tel"
                         value={formData.phone}
                         onChange={handleInputChange}
-                        placeholder="(555) 123-4567"
+                        placeholder="+91"
                       />
                     </div>
                   </div>
